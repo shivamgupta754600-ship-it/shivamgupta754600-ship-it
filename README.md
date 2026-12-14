@@ -30,6 +30,7 @@ I'm a **B.Tech CSE student** building AI systems that work outside a notebook: r
 
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="20"/> I build **RAG & agentic LLM apps** that cite sources and **abstain** when the evidence is weak
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" width="20"/> I've shipped **multilingual NLP** (Hindi · English · Hinglish) for public grievance routing
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="20"/> Built a **full-stack market analytics platform** with backtesting & Monte Carlo risk simulation
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="20"/> I care about **auth, rate limits, validation, tests & human review**
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="20"/> Currently learning **deep learning, LLM evaluation & AWS**
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="20"/> **Open to AI/ML and backend internships**
@@ -43,7 +44,7 @@ I'm a **B.Tech CSE student** building AI systems that work outside a notebook: r
 class Shivam:
     role   = "AI Engineer (in progress)"
     stack  = ["Python", "FastAPI",
-              "LangChain", "React"]
+              "React", "TypeScript"]
     builds = ["Agentic RAG",
               "ML pipelines",
               "Secure APIs"]
@@ -59,7 +60,7 @@ class Shivam:
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="34"/> Tech Stack</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,mysql,sqlite&perline=6" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,mysql,sqlite&perline=7" /><br/><br/>
   <img src="https://skillicons.dev/icons?i=fastapi,react,vite,tailwind,sklearn,git,github,vscode,aws&perline=9" />
 </p>
 
@@ -71,13 +72,45 @@ class Shivam:
   <img src="https://img.shields.io/badge/Agentic%20AI-8B6CFF?style=flat-square"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34"/> Things I've Built</h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="34"/> Featured Projects</h2>
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>📈 <a href="https://github.com/shivamgupta754600-ship-it/vectramark">VectraMark</a> <sub>⭐ flagship</sub></h3>
+
+> **A full-stack market research platform for gold, silver & US indices: analytics, backtesting, risk simulation and an AI daily brief.**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+🔹 **Analytics:** EMA, Bollinger, RSI, MACD, multi-timeframe bias, support/resistance, volatility & COT positioning<br/>
+🔹 **Strategy Lab:** backtests 4 strategies with realistic fills, ATR stops & costs, reporting Sharpe, drawdown & profit factor<br/>
+🔹 **Risk engine:** position sizing + **Monte Carlo** simulator for funded-account challenges
+
+</td>
+<td width="50%" valign="top">
+
+🔹 **AI daily brief** (Groq) built only from verified data, with a rule-based fallback and guardrails against trade advice<br/>
+🔹 **React + TypeScript dashboard:** candlestick charts, watchlist, heatmap, alerts, trade journal<br/>
+🔹 Data-quality checks across 10+ instruments · **~45 test files**
+
+</td>
+</tr>
+</table>
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -85,75 +118,73 @@ class Shivam:
 
 > **Routes citizen complaints to the right department, in Hindi, English or Hinglish.**
 
-A calibrated ML model gives each complaint a category **and** a confidence score. Low-confidence cases go to a human review queue instead of being guessed.
+A calibrated ML model gives each complaint a category **and** a confidence score. Low-confidence cases go to human review instead of being guessed.
 
 🔹 TF-IDF + calibrated LinearSVC · 8 municipal categories<br/>
-🔹 JWT auth · rate limiting · input guardrails<br/>
-🔹 React admin dashboard to approve / reject predictions
+🔹 JWT auth · rate limiting · input guardrails · tests<br/>
+🔹 Resident case tracking + staff review dashboard
 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🎓 <a href="https://github.com/shivamgupta754600-ship-it/CampusQuery-AI">CampusQuery AI</a></h3>
+<h3>🔀 <a href="https://github.com/shivamgupta754600-ship-it/hybrid-rag">Hybrid RAG</a></h3>
 
-> **An agentic RAG assistant that checks its own answers.**
+> **Document Q&A that combines keyword and semantic search to cut hallucinations.**
 
-Upload a PDF and ask questions. The agent retrieves, assesses the evidence, rewrites the query if needed, verifies, then **answers with sources or abstains**.
+Runs **BM25** and **embedding search** in parallel, merges them with **Reciprocal Rank Fusion**, then applies a relevance guardrail before the LLM answers.
 
-🔹 Bounded agent loop: retrieve → assess → rewrite → verify<br/>
-🔹 Per-session vector stores + ownership checks<br/>
-🔹 PDF validation · rate limits · automated tests
+🔹 BM25 + semantic retrieval fused with RRF<br/>
+🔹 Relevance guardrail against unsupported answers<br/>
+🔹 FastAPI backend + React UI over 8 policy documents
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>📈 <a href="https://github.com/shivamgupta754600-ship-it/vectramark">VectraMark</a></h3>
+<h3>🎓 <a href="https://github.com/shivamgupta754600-ship-it/CampusQuery-AI">CampusQuery AI</a></h3>
 
-> **Market intelligence for gold, silver & US indices.**
+> **An agentic RAG assistant that checks its own answers.**
 
-Pulls spot, futures and index data from several providers, then analyzes trends, volatility, positioning and news to produce structured research insights.
+The agent retrieves, assesses the evidence, rewrites the query if needed, verifies, then **answers with sources or abstains**.
 
-🔹 10+ instruments with explicit, unambiguous IDs<br/>
-🔹 Multi-provider data with validation<br/>
-🔹 Transparent about uncertainty (not financial advice)
+🔹 Bounded agent loop: retrieve → assess → rewrite → verify<br/>
+🔹 Per-session vector stores + ownership checks<br/>
+🔹 PDF validation · rate limits · pytest suite
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/Data%20Pipelines-6C47FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>⚖️ <a href="https://github.com/Arpit-tyagi001/ClaimLens">ClaimLens</a> <sub><i>team project</i></sub></h3>
+<h3>📄 <a href="https://github.com/shivamgupta754600-ship-it/rag-pdf-chatbot">RAG PDF Chatbot</a></h3>
 
-> **AI claim review with a human in the loop. I owned the backend.**
+> **Chat with any PDF, using a local or cloud LLM.**
 
-I built the API, data model and **staged pipeline runner**, which streams live progress and pauses for human confirmation.
+A clean, layered RAG service: PDF loading → chunking → ChromaDB vectors → answer generation with **Ollama** (local) or **Groq** (cloud).
 
-🔹 Per-stage timeouts · retries with backoff · resume after restart<br/>
-🔹 Live progress over SSE with replay<br/>
-🔹 Review workflow + append-only audit log
+🔹 Separate ingestion pipeline<br/>
+🔹 Routes / controllers / services / repositories layers<br/>
+🔹 Swappable local or cloud LLM
 
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/SSE-8B6CFF?style=flat-square"/> <img src="https://img.shields.io/badge/Pipelines-0f0c29?style=flat-square"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>📂 More projects</b></summary>
+<summary><b>📂 More work</b></summary>
 <br/>
 
 | Project | What it is |
 |---|---|
-| 🩺 [MedPredict](https://github.com/shivamgupta754600-ship-it/MedPredict) | ML classification served via FastAPI, with a Streamlit UI and MySQL prediction history *(educational)* |
-| 📄 [RAG PDF Chatbot](https://github.com/shivamgupta754600-ship-it/rag-pdf-chatbot) | Chat with your PDFs using LangChain + ChromaDB |
-| 🔀 [Hybrid RAG](https://github.com/shivamgupta754600-ship-it/hybrid-rag) | Keyword + semantic retrieval experiments |
-| 🦜 [LangChain Course](https://github.com/shivamgupta754600-ship-it/langchain-course) | My notes & code from learning LangChain |
+| 🩺 [MedPredict](https://github.com/shivamgupta754600-ship-it/MedPredict) | ML classifier served via a layered FastAPI backend, with a Streamlit UI and MySQL prediction history *(educational)* |
+| 🤝 [ClaimLens](https://github.com/Arpit-tyagi001/ClaimLens) | Team project: AI claim-review pipeline. I contributed documentation on AI verification and retrieval limitations |
 
 </details>
 
