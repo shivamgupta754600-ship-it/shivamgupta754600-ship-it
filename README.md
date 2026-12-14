@@ -13,7 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shivam-gupta-cse-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:shivamgupta754600@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=shivamgupta754600-ship-it&color=6C47FF&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
