@@ -199,16 +199,6 @@ A clean, layered RAG service: PDF loading → chunking → ChromaDB vectors → 
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%"/>
 </p>
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="34"/> Contributions, Eaten Daily</h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivamgupta754600-ship-it/shivamgupta754600-ship-it/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivamgupta754600-ship-it/shivamgupta754600-ship-it/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/shivamgupta754600-ship-it/shivamgupta754600-ship-it/output/github-snake-dark.svg" width="100%" />
-  </picture>
-</p>
-
 <h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="34"/> Right Now</h2>
 
 <p align="center">
